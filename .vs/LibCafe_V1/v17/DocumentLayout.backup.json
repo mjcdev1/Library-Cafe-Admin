@@ -1,0 +1,466 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\matth\\Downloads\\LibraryCafe_FINAL\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0D370CC1-8E19-41B2-AF89-EE14E98B6370}|LibCafe_V1.vcxproj|C:\\Users\\matth\\Downloads\\LibraryCafe_FINAL\\Library.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{0D370CC1-8E19-41B2-AF89-EE14E98B6370}|LibCafe_V1.vcxproj|solutionrelative:Library.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D370CC1-8E19-41B2-AF89-EE14E98B6370}|LibCafe_V1.vcxproj|C:\\Users\\matth\\Downloads\\LibraryCafe_FINAL\\Kids.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{0D370CC1-8E19-41B2-AF89-EE14E98B6370}|LibCafe_V1.vcxproj|solutionrelative:Kids.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D370CC1-8E19-41B2-AF89-EE14E98B6370}|LibCafe_V1.vcxproj|C:\\Users\\matth\\Downloads\\LibraryCafe_FINAL\\item.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{0D370CC1-8E19-41B2-AF89-EE14E98B6370}|LibCafe_V1.vcxproj|solutionrelative:item.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D370CC1-8E19-41B2-AF89-EE14E98B6370}|LibCafe_V1.vcxproj|C:\\Users\\matth\\Downloads\\LibraryCafe_FINAL\\Guide.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{0D370CC1-8E19-41B2-AF89-EE14E98B6370}|LibCafe_V1.vcxproj|solutionrelative:Guide.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D370CC1-8E19-41B2-AF89-EE14E98B6370}|LibCafe_V1.vcxproj|C:\\Users\\matth\\Downloads\\LibraryCafe_FINAL\\food.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{0D370CC1-8E19-41B2-AF89-EE14E98B6370}|LibCafe_V1.vcxproj|solutionrelative:food.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D370CC1-8E19-41B2-AF89-EE14E98B6370}|LibCafe_V1.vcxproj|C:\\Users\\matth\\Downloads\\LibraryCafe_FINAL\\Fanta.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{0D370CC1-8E19-41B2-AF89-EE14E98B6370}|LibCafe_V1.vcxproj|solutionrelative:Fanta.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D370CC1-8E19-41B2-AF89-EE14E98B6370}|LibCafe_V1.vcxproj|C:\\Users\\matth\\Downloads\\LibraryCafe_FINAL\\drink.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{0D370CC1-8E19-41B2-AF89-EE14E98B6370}|LibCafe_V1.vcxproj|solutionrelative:drink.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D370CC1-8E19-41B2-AF89-EE14E98B6370}|LibCafe_V1.vcxproj|C:\\Users\\matth\\Downloads\\LibraryCafe_FINAL\\Cafemenu.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{0D370CC1-8E19-41B2-AF89-EE14E98B6370}|LibCafe_V1.vcxproj|solutionrelative:Cafemenu.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D370CC1-8E19-41B2-AF89-EE14E98B6370}|LibCafe_V1.vcxproj|C:\\Users\\matth\\Downloads\\LibraryCafe_FINAL\\cafe.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{0D370CC1-8E19-41B2-AF89-EE14E98B6370}|LibCafe_V1.vcxproj|solutionrelative:cafe.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D370CC1-8E19-41B2-AF89-EE14E98B6370}|LibCafe_V1.vcxproj|C:\\Users\\matth\\Downloads\\LibraryCafe_FINAL\\SciFi.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{0D370CC1-8E19-41B2-AF89-EE14E98B6370}|LibCafe_V1.vcxproj|solutionrelative:SciFi.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D370CC1-8E19-41B2-AF89-EE14E98B6370}|LibCafe_V1.vcxproj|C:\\Users\\matth\\Downloads\\LibraryCafe_FINAL\\Non-Fiction.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{0D370CC1-8E19-41B2-AF89-EE14E98B6370}|LibCafe_V1.vcxproj|solutionrelative:Non-Fiction.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D370CC1-8E19-41B2-AF89-EE14E98B6370}|LibCafe_V1.vcxproj|C:\\Users\\matth\\Downloads\\LibraryCafe_FINAL\\merch.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{0D370CC1-8E19-41B2-AF89-EE14E98B6370}|LibCafe_V1.vcxproj|solutionrelative:merch.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D370CC1-8E19-41B2-AF89-EE14E98B6370}|LibCafe_V1.vcxproj|C:\\Users\\matth\\Downloads\\LibraryCafe_FINAL\\Library.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{0D370CC1-8E19-41B2-AF89-EE14E98B6370}|LibCafe_V1.vcxproj|solutionrelative:Library.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D370CC1-8E19-41B2-AF89-EE14E98B6370}|LibCafe_V1.vcxproj|C:\\Users\\matth\\Downloads\\LibraryCafe_FINAL\\Kids.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{0D370CC1-8E19-41B2-AF89-EE14E98B6370}|LibCafe_V1.vcxproj|solutionrelative:Kids.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D370CC1-8E19-41B2-AF89-EE14E98B6370}|LibCafe_V1.vcxproj|C:\\Users\\matth\\Downloads\\LibraryCafe_FINAL\\item.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{0D370CC1-8E19-41B2-AF89-EE14E98B6370}|LibCafe_V1.vcxproj|solutionrelative:item.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D370CC1-8E19-41B2-AF89-EE14E98B6370}|LibCafe_V1.vcxproj|C:\\Users\\matth\\Downloads\\LibraryCafe_FINAL\\Guide.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{0D370CC1-8E19-41B2-AF89-EE14E98B6370}|LibCafe_V1.vcxproj|solutionrelative:Guide.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D370CC1-8E19-41B2-AF89-EE14E98B6370}|LibCafe_V1.vcxproj|C:\\Users\\matth\\Downloads\\LibraryCafe_FINAL\\food.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{0D370CC1-8E19-41B2-AF89-EE14E98B6370}|LibCafe_V1.vcxproj|solutionrelative:food.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D370CC1-8E19-41B2-AF89-EE14E98B6370}|LibCafe_V1.vcxproj|C:\\Users\\matth\\Downloads\\LibraryCafe_FINAL\\Fanta.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{0D370CC1-8E19-41B2-AF89-EE14E98B6370}|LibCafe_V1.vcxproj|solutionrelative:Fanta.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D370CC1-8E19-41B2-AF89-EE14E98B6370}|LibCafe_V1.vcxproj|C:\\Users\\matth\\Downloads\\LibraryCafe_FINAL\\drink.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{0D370CC1-8E19-41B2-AF89-EE14E98B6370}|LibCafe_V1.vcxproj|solutionrelative:drink.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D370CC1-8E19-41B2-AF89-EE14E98B6370}|LibCafe_V1.vcxproj|C:\\Users\\matth\\Downloads\\LibraryCafe_FINAL\\cafe.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{0D370CC1-8E19-41B2-AF89-EE14E98B6370}|LibCafe_V1.vcxproj|solutionrelative:cafe.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D370CC1-8E19-41B2-AF89-EE14E98B6370}|LibCafe_V1.vcxproj|C:\\Users\\matth\\Downloads\\LibraryCafe_FINAL\\Library_V1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{0D370CC1-8E19-41B2-AF89-EE14E98B6370}|LibCafe_V1.vcxproj|solutionrelative:Library_V1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D370CC1-8E19-41B2-AF89-EE14E98B6370}|LibCafe_V1.vcxproj|C:\\Users\\matth\\Downloads\\LibraryCafe_FINAL\\merch.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{0D370CC1-8E19-41B2-AF89-EE14E98B6370}|LibCafe_V1.vcxproj|solutionrelative:merch.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D370CC1-8E19-41B2-AF89-EE14E98B6370}|LibCafe_V1.vcxproj|C:\\Users\\matth\\Downloads\\LibraryCafe_FINAL\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{0D370CC1-8E19-41B2-AF89-EE14E98B6370}|LibCafe_V1.vcxproj|solutionrelative:main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D370CC1-8E19-41B2-AF89-EE14E98B6370}|LibCafe_V1.vcxproj|C:\\Users\\matth\\Downloads\\LibraryCafe_FINAL\\Non-Fiction.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{0D370CC1-8E19-41B2-AF89-EE14E98B6370}|LibCafe_V1.vcxproj|solutionrelative:Non-Fiction.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D370CC1-8E19-41B2-AF89-EE14E98B6370}|LibCafe_V1.vcxproj|C:\\Users\\matth\\Downloads\\LibraryCafe_FINAL\\SciFi.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{0D370CC1-8E19-41B2-AF89-EE14E98B6370}|LibCafe_V1.vcxproj|solutionrelative:SciFi.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D370CC1-8E19-41B2-AF89-EE14E98B6370}|LibCafe_V1.vcxproj|C:\\Users\\matth\\Downloads\\LibraryCafe_FINAL\\preSet.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{0D370CC1-8E19-41B2-AF89-EE14E98B6370}|LibCafe_V1.vcxproj|solutionrelative:preSet.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "cafe.cpp",
+              "DocumentMoniker": "C:\\Users\\matth\\Downloads\\LibraryCafe_FINAL\\cafe.cpp",
+              "RelativeDocumentMoniker": "cafe.cpp",
+              "ToolTip": "C:\\Users\\matth\\Downloads\\LibraryCafe_FINAL\\cafe.cpp",
+              "RelativeToolTip": "cafe.cpp",
+              "ViewState": "AgIAAFABAAAAAAAAAAAAANYAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-04-15T14:51:45.897Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Cafemenu.cpp",
+              "DocumentMoniker": "C:\\Users\\matth\\Downloads\\LibraryCafe_FINAL\\Cafemenu.cpp",
+              "RelativeDocumentMoniker": "Cafemenu.cpp",
+              "ToolTip": "C:\\Users\\matth\\Downloads\\LibraryCafe_FINAL\\Cafemenu.cpp",
+              "RelativeToolTip": "Cafemenu.cpp",
+              "ViewState": "AgIAAJAAAAAAAAAAAAAAAB0AAABPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "OverriddenGroupName": "",
+              "WhenOpened": "2026-04-15T14:29:12.201Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "drink.cpp",
+              "DocumentMoniker": "C:\\Users\\matth\\Downloads\\LibraryCafe_FINAL\\drink.cpp",
+              "RelativeDocumentMoniker": "drink.cpp",
+              "ToolTip": "C:\\Users\\matth\\Downloads\\LibraryCafe_FINAL\\drink.cpp",
+              "RelativeToolTip": "drink.cpp",
+              "ViewState": "AgIAADkAAAAAAAAAAAAAADEAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-04-15T17:02:29.656Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Fanta.cpp",
+              "DocumentMoniker": "C:\\Users\\matth\\Downloads\\LibraryCafe_FINAL\\Fanta.cpp",
+              "RelativeDocumentMoniker": "Fanta.cpp",
+              "ToolTip": "C:\\Users\\matth\\Downloads\\LibraryCafe_FINAL\\Fanta.cpp",
+              "RelativeToolTip": "Fanta.cpp",
+              "ViewState": "AgIAAI0AAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-04-15T16:27:34.052Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "food.cpp",
+              "DocumentMoniker": "C:\\Users\\matth\\Downloads\\LibraryCafe_FINAL\\food.cpp",
+              "RelativeDocumentMoniker": "food.cpp",
+              "ToolTip": "C:\\Users\\matth\\Downloads\\LibraryCafe_FINAL\\food.cpp",
+              "RelativeToolTip": "food.cpp",
+              "ViewState": "AgIAAFcAAAAAAAAAAAAAACYAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-04-15T17:02:22.192Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Guide.cpp",
+              "DocumentMoniker": "C:\\Users\\matth\\Downloads\\LibraryCafe_FINAL\\Guide.cpp",
+              "RelativeDocumentMoniker": "Guide.cpp",
+              "ToolTip": "C:\\Users\\matth\\Downloads\\LibraryCafe_FINAL\\Guide.cpp",
+              "RelativeToolTip": "Guide.cpp",
+              "ViewState": "AgIAAJMAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-04-15T16:27:22.293Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "item.cpp",
+              "DocumentMoniker": "C:\\Users\\matth\\Downloads\\LibraryCafe_FINAL\\item.cpp",
+              "RelativeDocumentMoniker": "item.cpp",
+              "ToolTip": "C:\\Users\\matth\\Downloads\\LibraryCafe_FINAL\\item.cpp",
+              "RelativeToolTip": "item.cpp",
+              "ViewState": "AgIAAFUAAAAAAAAAAAAAAEMAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-04-15T14:54:22.388Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Kids.cpp",
+              "DocumentMoniker": "C:\\Users\\matth\\Downloads\\LibraryCafe_FINAL\\Kids.cpp",
+              "RelativeDocumentMoniker": "Kids.cpp",
+              "ToolTip": "C:\\Users\\matth\\Downloads\\LibraryCafe_FINAL\\Kids.cpp",
+              "RelativeToolTip": "Kids.cpp",
+              "ViewState": "AgIAAJAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-04-15T16:27:06.896Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Library.cpp",
+              "DocumentMoniker": "C:\\Users\\matth\\Downloads\\LibraryCafe_FINAL\\Library.cpp",
+              "RelativeDocumentMoniker": "Library.cpp",
+              "ToolTip": "C:\\Users\\matth\\Downloads\\LibraryCafe_FINAL\\Library.cpp",
+              "RelativeToolTip": "Library.cpp",
+              "ViewState": "AgIAAMsBAAAAAAAAAAAAANwBAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-04-15T14:27:02.846Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "SciFi.h",
+              "DocumentMoniker": "C:\\Users\\matth\\Downloads\\LibraryCafe_FINAL\\SciFi.h",
+              "RelativeDocumentMoniker": "SciFi.h",
+              "ToolTip": "C:\\Users\\matth\\Downloads\\LibraryCafe_FINAL\\SciFi.h",
+              "RelativeToolTip": "SciFi.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-04-15T17:29:23.25Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "merch.h",
+              "DocumentMoniker": "C:\\Users\\matth\\Downloads\\LibraryCafe_FINAL\\merch.h",
+              "RelativeDocumentMoniker": "merch.h",
+              "ToolTip": "C:\\Users\\matth\\Downloads\\LibraryCafe_FINAL\\merch.h",
+              "RelativeToolTip": "merch.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-04-15T14:57:32.166Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Library.h",
+              "DocumentMoniker": "C:\\Users\\matth\\Downloads\\LibraryCafe_FINAL\\Library.h",
+              "RelativeDocumentMoniker": "Library.h",
+              "ToolTip": "C:\\Users\\matth\\Downloads\\LibraryCafe_FINAL\\Library.h",
+              "RelativeToolTip": "Library.h",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAACgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-04-15T14:27:04.699Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Kids.h",
+              "DocumentMoniker": "C:\\Users\\matth\\Downloads\\LibraryCafe_FINAL\\Kids.h",
+              "RelativeDocumentMoniker": "Kids.h",
+              "ToolTip": "C:\\Users\\matth\\Downloads\\LibraryCafe_FINAL\\Kids.h",
+              "RelativeToolTip": "Kids.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-04-15T17:22:00.254Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Guide.h",
+              "DocumentMoniker": "C:\\Users\\matth\\Downloads\\LibraryCafe_FINAL\\Guide.h",
+              "RelativeDocumentMoniker": "Guide.h",
+              "ToolTip": "C:\\Users\\matth\\Downloads\\LibraryCafe_FINAL\\Guide.h",
+              "RelativeToolTip": "Guide.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-04-15T17:29:04.783Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "food.h",
+              "DocumentMoniker": "C:\\Users\\matth\\Downloads\\LibraryCafe_FINAL\\food.h",
+              "RelativeDocumentMoniker": "food.h",
+              "ToolTip": "C:\\Users\\matth\\Downloads\\LibraryCafe_FINAL\\food.h",
+              "RelativeToolTip": "food.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-04-15T17:29:02.584Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Fanta.h",
+              "DocumentMoniker": "C:\\Users\\matth\\Downloads\\LibraryCafe_FINAL\\Fanta.h",
+              "RelativeDocumentMoniker": "Fanta.h",
+              "ToolTip": "C:\\Users\\matth\\Downloads\\LibraryCafe_FINAL\\Fanta.h",
+              "RelativeToolTip": "Fanta.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-04-15T17:28:59.882Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "drink.h",
+              "DocumentMoniker": "C:\\Users\\matth\\Downloads\\LibraryCafe_FINAL\\drink.h",
+              "RelativeDocumentMoniker": "drink.h",
+              "ToolTip": "C:\\Users\\matth\\Downloads\\LibraryCafe_FINAL\\drink.h",
+              "RelativeToolTip": "drink.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-04-15T17:22:32.621Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "cafe.h",
+              "DocumentMoniker": "C:\\Users\\matth\\Downloads\\LibraryCafe_FINAL\\cafe.h",
+              "RelativeDocumentMoniker": "cafe.h",
+              "ToolTip": "C:\\Users\\matth\\Downloads\\LibraryCafe_FINAL\\cafe.h",
+              "RelativeToolTip": "cafe.h",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAACIAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-04-15T14:35:27.809Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Library_V1.cpp",
+              "DocumentMoniker": "C:\\Users\\matth\\Downloads\\LibraryCafe_FINAL\\Library_V1.cpp",
+              "RelativeDocumentMoniker": "Library_V1.cpp",
+              "ToolTip": "C:\\Users\\matth\\Downloads\\LibraryCafe_FINAL\\Library_V1.cpp",
+              "RelativeToolTip": "Library_V1.cpp",
+              "ViewState": "AgIAAIMAAAAAAAAAAAAAAB0BAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-04-15T14:27:01.718Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Non-Fiction.h",
+              "DocumentMoniker": "C:\\Users\\matth\\Downloads\\LibraryCafe_FINAL\\Non-Fiction.h",
+              "RelativeDocumentMoniker": "Non-Fiction.h",
+              "ToolTip": "C:\\Users\\matth\\Downloads\\LibraryCafe_FINAL\\Non-Fiction.h",
+              "RelativeToolTip": "Non-Fiction.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-04-15T14:39:10.952Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "item.h",
+              "DocumentMoniker": "C:\\Users\\matth\\Downloads\\LibraryCafe_FINAL\\item.h",
+              "RelativeDocumentMoniker": "item.h",
+              "ToolTip": "C:\\Users\\matth\\Downloads\\LibraryCafe_FINAL\\item.h",
+              "RelativeToolTip": "item.h",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABkAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-04-15T14:53:20.515Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "main.cpp",
+              "DocumentMoniker": "C:\\Users\\matth\\Downloads\\LibraryCafe_FINAL\\main.cpp",
+              "RelativeDocumentMoniker": "main.cpp",
+              "ToolTip": "C:\\Users\\matth\\Downloads\\LibraryCafe_FINAL\\main.cpp",
+              "RelativeToolTip": "main.cpp",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABYAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-04-15T14:37:25.089Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "merch.cpp",
+              "DocumentMoniker": "C:\\Users\\matth\\Downloads\\LibraryCafe_FINAL\\merch.cpp",
+              "RelativeDocumentMoniker": "merch.cpp",
+              "ToolTip": "C:\\Users\\matth\\Downloads\\LibraryCafe_FINAL\\merch.cpp",
+              "RelativeToolTip": "merch.cpp",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAACQAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-04-15T14:57:28.052Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Non-Fiction.cpp",
+              "DocumentMoniker": "C:\\Users\\matth\\Downloads\\LibraryCafe_FINAL\\Non-Fiction.cpp",
+              "RelativeDocumentMoniker": "Non-Fiction.cpp",
+              "ToolTip": "C:\\Users\\matth\\Downloads\\LibraryCafe_FINAL\\Non-Fiction.cpp",
+              "RelativeToolTip": "Non-Fiction.cpp",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-04-15T16:25:44.166Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "SciFi.cpp",
+              "DocumentMoniker": "C:\\Users\\matth\\Downloads\\LibraryCafe_FINAL\\SciFi.cpp",
+              "RelativeDocumentMoniker": "SciFi.cpp",
+              "ToolTip": "C:\\Users\\matth\\Downloads\\LibraryCafe_FINAL\\SciFi.cpp",
+              "RelativeToolTip": "SciFi.cpp",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-04-15T16:25:33.429Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{26341fe2-71dd-46fd-bb1b-2e51a92a0d64}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "preSet.cpp",
+              "DocumentMoniker": "C:\\Users\\matth\\Downloads\\LibraryCafe_FINAL\\preSet.cpp",
+              "RelativeDocumentMoniker": "preSet.cpp",
+              "ToolTip": "C:\\Users\\matth\\Downloads\\LibraryCafe_FINAL\\preSet.cpp",
+              "RelativeToolTip": "preSet.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-04-15T14:52:51.055Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
